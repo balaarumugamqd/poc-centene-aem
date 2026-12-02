@@ -1,3 +1,4 @@
+
 {
   "definitions": [
     {
@@ -9,7 +10,9 @@
             "resourceType": "core/franklin/components/columns/v1/columns",
             "template": {
               "columns": "2",
-              "rows": "1"
+              "rows": "1",
+              "cfPath": "",
+              "cfVariation": ""
             }
           }
         }
@@ -33,6 +36,16 @@
           "name": "rows",
           "value": "",
           "label": "Rows"
+        },
+        {
+          "component": "aem-content-fragment",
+          "name": "cfPath",
+          "label": "Select Content Fragment",
+          "valueType": "string",
+          "variationName": "cfVariation",
+          "validation": {
+            "rootPath": "/content/dam/content-fragments/shared/en/care"
+          }
         }
       ]
     }
