@@ -164,19 +164,22 @@
     "id": "columns",
     "fields": [
       {
-        "component": "text",
-        "valueType": "number",
-        "name": "columns",
-        "value": "",
-        "label": "Columns"
-      },
-      {
-        "component": "text",
-        "valueType": "number",
-        "name": "rows",
-        "value": "",
-        "label": "Rows"
-      }
+  "component": "text",
+  "valueType": "number",
+  "name": "rows",
+  "value": "",
+  "label": "Rows"
+},
+{
+  "component": "aem-content-fragment",
+  "name": "cfPath",
+  "label": "Select Content Fragment",
+  "valueType": "string",
+  "variationName": "cfVariation",
+  "validation": {
+    "rootPath": "/content/dam/test-centene-demo/hello-test-field"
+  }
+}
     ]
   },
   {
