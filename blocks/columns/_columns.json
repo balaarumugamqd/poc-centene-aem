@@ -43,7 +43,7 @@
           "valueType": "string",
           "variationName": "cfVariation",
           "validation": {
-            "rootPath": "/content/dam/content-fragments/shared/en/care"
+            "rootPath": "/content/dam/test-centene-demo/hello-test-field"
           }
         }
       ]
