@@ -8,11 +8,10 @@
         "xwalk": {
           "page": {
             "resourceType": "core/franklin/components/columns/v1/columns",
-            "template": {
+           "template": {
+              "model": "columns",
               "columns": "2",
-              "rows": "1",
-              "cfPath": "",
-              "cfVariation": ""
+              "rows": "1"
             }
           }
         }
